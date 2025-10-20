@@ -1,0 +1,106 @@
+.bg-container{
+    display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 32px;
+  margin-top: 32px;
+}
+.your-balance-container{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #ecfccb;
+  width: 32%;
+  border: 1px solid #84cc16;
+  border-radius: 16px;
+  margin: 0 10px;
+}
+.balance-img{
+  width: 64px;
+  height: 64px;
+  margin: 24px;
+}
+.balance-details{
+    display: flex;
+    flex-direction: column;
+    margin-left : 20px;
+}
+.your-balance {
+  color: #475569;
+  font-size: 18px;
+  font-family: 'Roboto';
+  line-height: 1.3;
+  margin: 0px;
+}
+.balance-amount {
+    color: #334155;
+    font-size: 24px;
+    font-family: 'Roboto';
+    font-weight: 500;
+    margin-top: 0px;
+}
+.detailed-heading{
+  color: #475569;
+  font-size: 18px;
+  font-family: 'Roboto';
+  line-height: 1.3;
+  margin: 0px;
+}
+.detailed-text{
+    color: #334155;
+    font-size: 24px;
+    font-family: 'Roboto';
+    font-weight: 500;
+    margin-top: 0px;
+}
+.income-container{
+   display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color:  #cffafe;
+  width: 32%;
+  border: 1px solid  #06b6d4;
+  border-radius: 16px;
+  margin: 0 10px;
+}
+.income-img{
+  width: 64px;
+  height: 64px;
+  margin: 24px;
+
+}
+.income-details{
+    display: flex;
+    flex-direction: column;
+    margin-left : 20px;
+}
+.expenses-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #ede9fe;
+  width: 32%;
+  border: 1px solid #7c3aed;
+  border-radius: 16px;
+  margin: 0 10px;
+}
+.details-img{
+  width: 64px;
+  height: 64px;
+  margin: 24px;
+}
+
+@media screen and (max-width: 768px) {
+  .bg-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .your-balance-container,
+  .income-container,
+  .expenses-container {
+    width: 100%;
+    margin: 8px 0;
+  }
+}
