@@ -7,8 +7,6 @@ money manager output gif
 
 Design Files
 Click to view
-Extra Small (Size < 576px) and Small (Size >= 576px)
-Medium (Size >= 768px), Large (Size >= 992px) and Extra Large (Size >= 1200px)
 Set Up Instructions
 Click to view
 Completion Instructions
